@@ -238,3 +238,17 @@ footer p {
         padding: 60px 20px;
     }
 }
+/* Profile Photo */
+.profile-photo {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0 auto 25px;
+    border: 5px solid #00d9ff;
+    box-shadow:
+        0 0 15px #00d9ff,
+        0 0 30px #00d9ff;
+}
