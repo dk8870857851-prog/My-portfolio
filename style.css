@@ -84,6 +84,8 @@ section p {
     margin: 20px;
 }
 
+/* Buttons */
+
 .btn {
     display: inline-block;
     background: #0ea5e9;
@@ -98,6 +100,27 @@ section p {
 .btn:hover {
     background: #0284c7;
     transform: translateY(-3px);
+}
+
+/* Profile Photo */
+
+#home img.profile-photo {
+    width: 220px !important;
+    height: 220px !important;
+    min-width: 220px;
+    min-height: 220px;
+    max-width: 220px;
+    max-height: 220px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50% !important;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0 auto 25px;
+    border: 5px solid #00d9ff;
+    box-shadow:
+        0 0 15px #00d9ff,
+        0 0 30px #00d9ff;
 }
 
 /* Skills */
@@ -237,18 +260,11 @@ footer p {
     section {
         padding: 60px 20px;
     }
-}
-/* Profile Photo */
-.profile-photo {
-    width: 220px;
-    height: 220px;
-    border-radius: 50%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
-    margin: 0 auto 25px;
-    border: 5px solid #00d9ff;
-    box-shadow:
-        0 0 15px #00d9ff,
-        0 0 30px #00d9ff;
+
+    #home img.profile-photo {
+        width: 180px !important;
+        height: 180px !important;
+        min-width: 180px;
+        min-height: 180px;
+    }
 }
